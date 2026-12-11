@@ -1,7 +1,7 @@
 project(
 	'sway-plasma',
 	'c',
-	version: '0.2.1',
+	version: '0.2.2',
 	license: 'MIT',
 	meson_version: '>=1.3',
 	default_options: [
